@@ -1,0 +1,172 @@
+/* Styles shared between the in-editor preview and the exported static site. */
+
+.wm-site-nav {
+  background: #14161c;
+  color: #fff;
+}
+.wm-nav-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.wm-nav-brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.wm-nav-links {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.wm-nav-links a {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+.wm-nav-links a:hover,
+.wm-nav-links a.active {
+  color: #fff;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #1f2430;
+  margin: 0;
+  line-height: 1.6;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.wm-block-pad {
+  padding: 1.25rem 1.5rem;
+}
+
+.wm-hero {
+  position: relative;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-color: #23262f;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+.wm-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.wm-hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  padding: 2rem;
+}
+.wm-hero-heading {
+  font-size: clamp(2rem, 5vw, 3.25rem);
+  margin: 0 0 1rem;
+  font-weight: 700;
+  outline: none;
+}
+.wm-hero-sub {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-bottom: 1.5rem;
+  outline: none;
+}
+
+.wm-heading {
+  margin: 0;
+  font-weight: 700;
+  outline: none;
+}
+.wm-heading-1 {
+  font-size: 2.25rem;
+}
+.wm-heading-2 {
+  font-size: 1.75rem;
+}
+.wm-heading-3 {
+  font-size: 1.3rem;
+}
+
+.wm-text {
+  outline: none;
+}
+.wm-text p {
+  margin: 0 0 0.75em;
+}
+.wm-text a {
+  color: #3457d5;
+}
+
+.wm-image img {
+  max-width: 100%;
+  display: block;
+  border-radius: 6px;
+}
+.wm-image-contained img {
+  max-width: 640px;
+  margin: 0 auto;
+}
+.wm-image figcaption {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin-top: 0.5rem;
+}
+.wm-image-placeholder {
+  background: #eef0f3;
+  border: 2px dashed #cbd2d9;
+  border-radius: 6px;
+  padding: 3rem 1rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+.wm-btn {
+  display: inline-block;
+  padding: 0.7em 1.5em;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  outline: none;
+}
+.wm-btn-primary {
+  background: #3457d5;
+  color: #fff;
+}
+.wm-btn-outline {
+  background: transparent;
+  border: 2px solid currentColor;
+  color: inherit;
+}
+
+.wm-divider {
+  border: none;
+  border-top: 1px solid #e1e4e8;
+  margin: 0;
+}
+
+.wm-columns {
+  display: grid;
+  gap: 1.5rem;
+}
+.wm-column {
+  min-width: 0;
+}
+
+.wm-spacer {
+  width: 100%;
+}
